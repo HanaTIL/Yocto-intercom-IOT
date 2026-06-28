@@ -1,0 +1,16 @@
+[Unit]
+Description=Yocto Intercom MQTT Pipeline Agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+ExecStart=/usr/bin/python3 /usr/bin/mqtt_publisher.py
+Restart=on-failure
+RestartSec=5
+PrivateTmp=no
+
+
+[Install]
+WantedBy=multi-user.target

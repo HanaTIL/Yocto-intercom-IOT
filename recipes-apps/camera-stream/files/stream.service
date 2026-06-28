@@ -1,0 +1,12 @@
+[unit]
+Description=Intercom stream
+
+[service]
+ExecStart=/usr/bin/stream
+Restart=always
+RestartSec=2
+StandardOutput=journal
+StandardEroor=journal
+
+[Install]
+WantedBy=multi-user.target

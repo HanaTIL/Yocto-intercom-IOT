@@ -1,0 +1,34 @@
+# Certificates and keys
+*.key
+*.crt
+*.pem
+*.csr
+*.srl
+
+# Mosquitto config with credentials
+local-broker.conf
+
+# SQLite databases
+*.db
+
+# Yocto build output (massive, never commit)
+build/tmp/
+build/cache/
+build/sstate-cache/
+build/downloads/
+
+# Yocto generated files
+*.pyc
+__pycache__/
+
+# BitBake lock files
+bitbake.lock
+bitbake.sock
+
+# Editor artifacts
+*.bb~
+*~
+.vscode/
+
+# Terminal paste artifact in your tree
+$'\033[200~'
